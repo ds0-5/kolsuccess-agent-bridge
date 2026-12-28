@@ -1,0 +1,4 @@
+agent_bridge errors
+
+type=json_parse object=m1 message=JSON 解析失败: Expecting ',' delimiter: line 1 column 40 (char 39)
+type=missing_field object=m2 message=缺少 creatorId

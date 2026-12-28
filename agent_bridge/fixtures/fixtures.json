@@ -1,0 +1,228 @@
+{
+  "criteria": {
+    "platform": "TikTok",
+    "region": "US",
+    "language": "en",
+    "followerMin": 10000,
+    "followerMax": 100000,
+    "avgViewsMin": 2000,
+    "gender": "all",
+    "mode": "pro"
+  },
+  "creators": [
+    {
+      "creatorId": "c001",
+      "name": "Anna",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "fair",
+      "followerCount": 52000,
+      "avgViews": 8200,
+      "gender": "female",
+      "hasContact": true,
+      "email": "anna@example.com"
+    },
+    {
+      "creatorId": "c002",
+      "name": "Bob",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "medium",
+      "followerCount": 15000,
+      "avgViews": 3000,
+      "gender": "male",
+      "hasContact": false,
+      "email": null
+    },
+    {
+      "creatorId": "c003",
+      "name": "Cara",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "light",
+      "followerCount": 80000,
+      "avgViews": 12000,
+      "gender": "female",
+      "hasContact": true,
+      "email": "dup@example.com"
+    },
+    {
+      "creatorId": "c004",
+      "name": "Dan",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "dark",
+      "followerCount": 60000,
+      "avgViews": 9000,
+      "gender": "male",
+      "hasContact": true,
+      "email": "dup@example.com"
+    },
+    {
+      "creatorId": "c005",
+      "name": "Eva",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "fair",
+      "followerCount": 500000,
+      "avgViews": 50000,
+      "gender": "female",
+      "hasContact": true,
+      "email": "eva@example.com"
+    },
+    {
+      "creatorId": "c006",
+      "name": "Frank",
+      "platform": "YouTube",
+      "region": "US",
+      "language": "en",
+      "skinTone": "medium",
+      "followerCount": 40000,
+      "avgViews": 5000,
+      "gender": "male",
+      "hasContact": true,
+      "email": "frank@example.com"
+    },
+    {
+      "creatorId": "c007",
+      "name": "Grace",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "es",
+      "skinTone": "light",
+      "followerCount": 30000,
+      "avgViews": 4000,
+      "gender": "female",
+      "hasContact": true,
+      "email": null
+    },
+    {
+      "creatorId": "c008",
+      "name": "Henry",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "dark",
+      "followerCount": 20000,
+      "avgViews": 1000,
+      "gender": "male",
+      "hasContact": true,
+      "email": "henry@example.com"
+    },
+    {
+      "creatorId": "c009",
+      "name": "Ivy",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "medium",
+      "followerCount": 12000,
+      "avgViews": 2500,
+      "gender": "female",
+      "hasContact": true,
+      "email": "ivy@example.com"
+    },
+    {
+      "creatorId": "c010",
+      "name": "Jack",
+      "platform": "TikTok",
+      "region": "US",
+      "language": "en",
+      "skinTone": "fair",
+      "followerCount": 90000,
+      "avgViews": 15000,
+      "gender": "male",
+      "hasContact": true,
+      "email": ""
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "p1",
+      "name": "Spring Launch",
+      "status": "active",
+      "expired": false,
+      "messageTemplateId": "tpl_welcome",
+      "hasContent": true
+    },
+    {
+      "projectId": "p2",
+      "name": "Expired Campaign",
+      "status": "expired",
+      "expired": true,
+      "messageTemplateId": "tpl_welcome",
+      "hasContent": true
+    },
+    {
+      "projectId": "p3",
+      "name": "Empty Template Campaign",
+      "status": "active",
+      "expired": false,
+      "messageTemplateId": null,
+      "hasContent": false
+    }
+  ],
+  "invite_requests": [
+    {
+      "requestId": "r1",
+      "projectId": "p1",
+      "creatorIds": ["c001", "c003", "c004", "c010", "c001", "c009"]
+    },
+    {
+      "requestId": "r2",
+      "projectId": "p2",
+      "creatorIds": ["c001"]
+    },
+    {
+      "requestId": "r3",
+      "projectId": "p3",
+      "creatorIds": ["c009"]
+    }
+  ],
+  "negotiation_threads": [
+    {
+      "threadId": "th001",
+      "projectId": "p1",
+      "creatorId": "c001",
+      "status": "open",
+      "deliverables": [
+        {"deliverableId": "d001", "label": "TikTok video 1"},
+        {"deliverableId": "d002", "label": "Instagram post 1"}
+      ],
+      "negotiationItems": [
+        {"deliverableId": "d001", "price": 500, "currency": "USD", "note": "first offer"},
+        {"deliverableId": "d002", "price": 300, "currency": "USD", "note": "first offer"}
+      ]
+    },
+    {
+      "threadId": "th002",
+      "projectId": "p1",
+      "creatorId": "c003",
+      "status": "open",
+      "deliverables": [
+        {"deliverableId": "d003", "label": "TikTok video 1"}
+      ],
+      "negotiationItems": [
+        {"deliverableId": "d003", "price": 420, "currency": "USD", "note": "first offer"},
+        {"deliverableId": "d004", "price": 100, "currency": "USD", "note": "extra item"}
+      ]
+    }
+  ],
+  "invite_results": [
+    {"creatorId": "c001", "status": "queued"},
+    {"creatorId": "c010", "status": "skipped", "reason": "no_email"},
+    {"creatorId": "c004", "status": "duplicate", "reason": "duplicate_email"},
+    {"creatorId": "c009", "status": "failed", "reason": "drain_budget_exceeded"},
+    {"creatorId": "c003", "status": "failed", "reason": "429", "retryAfter": 30},
+    {"creatorId": "c005", "status": "failed", "reason": "401"}
+  ],
+  "malformed_records": [
+    {"recordId": "m1", "raw": "{\"creatorId\":\"c011\",\"platform\":\"TikTok\""},
+    {"recordId": "m2", "platform": "TikTok", "region": "US"}
+  ]
+}
